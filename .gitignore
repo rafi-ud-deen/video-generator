@@ -1,0 +1,8 @@
+node_modules/
+*.mp4
+*.mov
+*.avi
+temp_project/
+package-lock.json
+.DS_Store
+Thumbs.db
